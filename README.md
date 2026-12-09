@@ -15,16 +15,16 @@ The following diagram illustrates the EdgeErgo processing pipeline, from webcam 
 
  Key Features
 
-- Human Pose Estimation:** Uses OpenVINO and the `human-pose-estimation-0001` model to detect human body keypoints.
-- Webcam-Based Assessment:** Captures live video frames using OpenCV.
-- Person Tracking and Locking:** Maintains a consistent person target during assessment.
-- Baseline Calibration:** Establishes an upright posture reference before assessment.
-- Posture Feature Extraction:** Derives posture-related measurements from detected keypoints.
-- RULA-Inspired Scoring:** Evaluates posture using a RULA-inspired assessment approach.
-- Risk Classification:** Categorizes ergonomic risk into Low, Medium, and High levels.
-- Assessment Visualization:** Displays posture and assessment information through an OpenCV interface.
-- Session Logging:** Stores assessment information in CSV files.
-- Model Training Workflows:** Includes separate workflows for risk classification and MultiPosture-based modeling.
+- Human Pose Estimation:Uses OpenVINO and the `human-pose-estimation-0001` model to detect human body keypoints.
+- Webcam-Based Assessment: Captures live video frames using OpenCV.
+- Person Tracking and Locking: Maintains a consistent person target during assessment.
+- Baseline Calibration:Establishes an upright posture reference before assessment.
+- Posture Feature Extraction: Derives posture-related measurements from detected keypoints.
+- RULA-Inspired Scoring:Evaluates posture using a RULA-inspired assessment approach.
+- Risk Classification:Categorizes ergonomic risk into Low, Medium, and High levels.
+- Assessment Visualization: Displays posture and assessment information through an OpenCV interface.
+- Session Logging:Stores assessment information in CSV files.
+- Model Training Workflows: Includes separate workflows for risk classification and MultiPosture-based modeling.
 
 ## Technology Stack
 
@@ -78,16 +78,16 @@ Edgeegro/
 
 The primary application follows these stages:
 
-1. Webcam Input:** Captures live video from the connected webcam.
-2. Frame Processing:** Uses OpenCV to capture and process video frames.
-3. Pose Estimation:** Performs human pose estimation using OpenVINO.
-4. Keypoint Extraction:** Extracts body keypoints from the model output.
-5. Person Tracking and Locking:** Maintains the selected person for consistent assessment.
-6. Baseline Calibration:** Establishes an upright posture reference.
-7. Posture Feature Extraction:** Calculates posture-related features from detected keypoints.
-8. RULA-Inspired Scoring:** Evaluates posture using the extracted features.
-9. Risk Classification:** Assigns an ergonomic risk category.
-10. Assessment Output:** Displays the assessment and records session information.
+1. Webcam Input: Captures live video from the connected webcam.
+2. Frame Processing: Uses OpenCV to capture and process video frames.
+3. Pose Estimation: Performs human pose estimation using OpenVINO.
+4. Keypoint Extraction: Extracts body keypoints from the model output.
+5. Person Tracking and Locking: Maintains the selected person for consistent assessment.
+6. Baseline Calibration: Establishes an upright posture reference.
+7. Posture Feature Extraction: Calculates posture-related features from detected keypoints.
+8. RULA-Inspired Scoring: Evaluates posture using the extracted features.
+9. Risk Classification: Assigns an ergonomic risk category.
+10. Assessment Output: Displays the assessment and records session information.
 
 Installation and Setup
 
